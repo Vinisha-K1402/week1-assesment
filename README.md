@@ -1,25 +1,34 @@
-# Week 1 Assessment – Python & Data Engineering
+# Week 1 Assessment – Main Branch Version
 
 ## Project Overview
 
 This project analyses employee data using Python,
-Pandas, NumPy and Matplotlib.
+Pandas, NumPy, Matplotlib and Jupyter Notebook.
 
-## Dataset
+## Project Structure
 
-The dataset contains 8 employees from 4 departments.
+- data: Employee dataset
+- notebooks: Jupyter analysis
+- reports: Generated charts and reports
+- src: Python analysis scripts
 
 ## Setup Instructions
 
 1. Clone the repository.
-2. Create a virtual environment.
-3. Install the required packages.
-4. Run the Python analysis.
+2. Create a virtual environment using python -m venv .venv.
+3. Activate the environment.
+4. Install packages using pip install pandas numpy matplotlib.
+5. Run python src/task4_analysis.py.
 
-## Findings
+## Five-Line Summary of Findings
 
-- Total employees: 8
-- Sales headcount: 2
-- HR headcount: 2
-- IT headcount: 3
-- Finance headcount: 1
+1. Total employees: 8.
+2. IT has the highest headcount with 3 employees.
+3. Sales and HR have 2 employees each.
+4. Finance has 1 employee.
+5. Average employee salary is 58500.
+
+## Conclusion
+
+The analysis demonstrates Python programming,
+data analysis, visualization and Git workflow.
