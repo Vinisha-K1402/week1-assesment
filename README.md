@@ -1,4 +1,4 @@
-# Week 1 Assessment – HR Analytics Feature Branch
+# Week 1 Assessment – Main Branch Version
 
 ## Project Overview
 
